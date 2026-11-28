@@ -1,0 +1,12 @@
+[
+  {"q": "How much does TV mounting cost in North Hollywood?", "a": "Labor is a flat price by screen size: {{size_list}}. A mount is optional: we can bring a fixed or tilt mount (+${{fixed}}) or a full-motion mount (+${{full}}), or use yours at no charge. Brick, concrete or stone walls add ${{masonry}}. Use the price calculator to see your total before you book."},
+  {"q": "How long does installation take?", "a": "A single TV on a standard wall usually takes about an hour. Masonry walls, ceiling mounts, cord covers and extra items add some time. We'll give you an arrival window when you book."},
+  {"q": "Can you mount TVs on brick or concrete?", "a": "Yes. We drill with masonry bits and use anchors rated for brick, concrete and stone. Masonry walls add ${{masonry}} to the job."},
+  {"q": "Can you mount an 85-inch or 100-inch TV?", "a": "Yes. Large TVs go on heavy-duty mounts anchored into studs or masonry. Mounting is ${{s85}} for 76\"–85\", ${{s100}} for 86\"–100\" and ${{s100plus}} for TVs over 100\"."},
+  {"q": "Do you provide TV mounting brackets?", "a": "Yes. We can bring a fixed or tilt mount for ${{fixed}} or a full-motion mount for ${{full}}. If you already have a mount, we'll use it at no extra charge."},
+  {"q": "Can you mount a TV above a fireplace?", "a": "Yes. Above a fireplace we usually recommend a tilt or full-motion mount so you can angle the screen down to your seating. We check the wall material first; brick or stone fireplaces add ${{masonry}}."},
+  {"q": "Do you offer same-day appointments?", "a": "Often, yes. Open times show live in the booking calendar, or call or text {{phone}} and we'll tell you the earliest slot."},
+  {"q": "What areas do you service?", "a": "North Hollywood and nearby neighborhoods, including {{area_list}}."},
+  {"q": "Do I need to purchase my own TV mount?", "a": "No. You can use your own mount, or we bring one for you. If you're not sure which type fits your room, ask us when you book."},
+  {"q": "How do I book an appointment?", "a": "Use the price calculator and pick a time in the booking calendar, or call or text {{phone}}. You pay after the job is done."}
+]

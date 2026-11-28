@@ -1,0 +1,112 @@
+{
+  "_help": "Areas with \"page\": true get their own landing page. Only turn that on when you can write real, specific local details for it (no copy-paste pages).",
+  "primary": "North Hollywood",
+  "areas": [
+    {
+      "name": "Studio City",
+      "slug": "studio-city",
+      "page": true,
+      "intro": "Studio City homes range from hillside houses above Ventura Boulevard to newer condos along Laurel Canyon and Colfax. We mount TVs on everything from older plaster walls in the hills to steel-stud walls in newer buildings.",
+      "notes": [
+        "Many condo buildings near Ventura Blvd have steel studs or concrete; we bring the right anchors for both.",
+        "Hillside homes often have plaster over lath, which we drill carefully to avoid cracking.",
+        "Street parking near Ventura Blvd is tight, so tell us about building access when you book."
+      ]
+    },
+    {
+      "name": "Sherman Oaks",
+      "slug": "sherman-oaks",
+      "page": true,
+      "intro": "From apartments along Ventura Boulevard to houses south of the boulevard, Sherman Oaks has many living rooms built around a fireplace. We mount above fireplaces on drywall, brick or stone, and full-motion arms for open layouts.",
+      "notes": [
+        "Brick and stone fireplaces are common in older Sherman Oaks homes; masonry mounting is +${{masonry}}.",
+        "High-rise and mid-rise buildings often have concrete walls, which we handle with masonry anchors.",
+        "Let us know about HOA move-in rules or loading-zone parking for your building."
+      ]
+    },
+    {
+      "name": "Burbank",
+      "slug": "burbank",
+      "page": true,
+      "intro": "Burbank's mix of mid-century houses in the Magnolia Park and Rancho areas and newer apartments downtown means a wide range of walls. We're about 10 minutes from North Hollywood, so Burbank appointments are easy to fit in.",
+      "notes": [
+        "Mid-century Burbank houses often have plaster walls; plaster mounting has no extra charge.",
+        "Downtown Burbank apartments commonly use steel studs; we use toggle anchors rated for the TV's weight.",
+        "Burbank is close by, so ask about same-day times."
+      ]
+    },
+    {
+      "name": "Valley Village",
+      "slug": "valley-village",
+      "page": true,
+      "intro": "Valley Village sits right next to North Hollywood, between the 170 and Laurel Canyon. It's one of the closest areas we serve, with a mix of apartments, townhomes and single-family homes.",
+      "notes": [
+        "Apartment and townhome installs often call for a full-motion mount to aim the TV around tight layouts.",
+        "We can patch the small holes from your old mount when we remove it.",
+        "Because it's so close, ask about same-day times."
+      ]
+    },
+    {
+      "name": "Toluca Lake",
+      "slug": "toluca-lake",
+      "page": true,
+      "intro": "Toluca Lake's older homes, many from the 1930s to 1950s, often have plaster walls and brick fireplaces. We take extra care with these walls so the install looks clean and the finish stays intact.",
+      "notes": [
+        "Plaster-and-lath walls are common; we locate studs carefully before drilling.",
+        "Brick fireplaces are common in older homes here; masonry mounting is +${{masonry}}.",
+        "Have a Samsung Frame TV? We install it flush with its slim mount."
+      ]
+    },
+    {
+      "name": "Van Nuys",
+      "slug": "van-nuys",
+      "page": true,
+      "intro": "Van Nuys covers a large part of the central Valley, with ranch-style houses, apartment complexes and some stucco-and-block construction. We bring masonry bits on every job, so block walls aren't a problem.",
+      "notes": [
+        "Some Van Nuys homes and garages have cinder-block walls; masonry mounting is +${{masonry}}.",
+        "Garage and patio TVs are common requests; tell us if the wall is outdoors.",
+        "Apartment complexes may need a parking pass or gate code; add it in the booking notes."
+      ]
+    },
+    {
+      "name": "Universal City",
+      "slug": "universal-city",
+      "page": false
+    },
+    {
+      "name": "Valley Glen",
+      "slug": "valley-glen",
+      "page": false
+    },
+    {
+      "name": "Sun Valley",
+      "slug": "sun-valley",
+      "page": false
+    },
+    {
+      "name": "North Hills",
+      "slug": "north-hills",
+      "page": false
+    },
+    {
+      "name": "Hollywood",
+      "slug": "hollywood",
+      "page": false
+    },
+    {
+      "name": "West Hollywood",
+      "slug": "west-hollywood",
+      "page": false
+    },
+    {
+      "name": "Glendale",
+      "slug": "glendale",
+      "page": false
+    },
+    {
+      "name": "Los Feliz",
+      "slug": "los-feliz",
+      "page": false
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+name: Build and test site
+
+# Runs whenever prices, FAQs, photos, services or code change on main.
+# Rebuilds the HTML, checks it, runs the customer-journey tests, and
+# commits the rebuilt pages so Hostinger deploys them.
+on:
+  push:
+    branches: [main]
+    paths: ["data/**", "photos/**", "brand/**", "tools/**", "assets/site.css", "assets/site.js", "tests/**", ".github/workflows/**"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: build-${{ github.ref }}
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install Pillow==11.0.0
+      - name: Build site
+        run: python3 tools/build.py
+      - name: Check links, SEO and wording
+        run: python3 tools/check_site.py
+      - uses: actions/setup-node@v4
+        with: { node-version: "22" }
+      - name: Install test browser
+        run: npm install --no-save playwright@1.48.2 && npx playwright install --with-deps chromium
+      - name: Customer journey tests
+        run: node --test tests/journey.test.mjs
+      - name: Commit rebuilt pages
+        if: github.event_name != 'pull_request'
+        run: |
+          git config user.name "site-builder"
+          git config user.email "site-builder@users.noreply.github.com"
+          git add -A -- ':!node_modules'
+          if git diff --cached --quiet; then echo "Nothing to commit"; exit 0; fi
+          git commit -m "Rebuild site from data changes"
+          git push

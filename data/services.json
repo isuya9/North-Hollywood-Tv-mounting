@@ -1,0 +1,74 @@
+[
+  {
+    "id": "standard",
+    "title": "Standard TV Mounting",
+    "icon": "tv",
+    "short": "TVs up to 75\" mounted level and secure into studs, with the cables tidied.",
+    "page": "tv-mounting.html",
+    "price_label": "From ${{s42}}"
+  },
+  {
+    "id": "large",
+    "title": "Large TV Mounting",
+    "icon": "tvlarge",
+    "short": "76\" to 100\"+ screens on heavy-duty mounts, lifted and set safely.",
+    "page": "tv-mounting.html#large-tvs",
+    "price_label": "From ${{s85}}"
+  },
+  {
+    "id": "frame",
+    "title": "Samsung Frame TV",
+    "icon": "frame",
+    "short": "Flush, gallery-style install with the slim mount the Frame needs.",
+    "page": "samsung-frame-tv-mounting.html",
+    "price_label": "From ${{s42}}"
+  },
+  {
+    "id": "fireplace",
+    "title": "Above Fireplace",
+    "icon": "fire",
+    "short": "Centered over the mantel at a comfortable angle, on drywall, brick or stone.",
+    "page": "above-fireplace-tv-mounting.html",
+    "price_label": "From ${{s42}}"
+  },
+  {
+    "id": "masonry",
+    "title": "Brick & Concrete",
+    "icon": "brick",
+    "short": "Masonry bits and rated anchors for brick, block, concrete and stone walls.",
+    "page": "brick-concrete-tv-mounting.html",
+    "price_label": "+${{masonry}} per install"
+  },
+  {
+    "id": "fullmotion",
+    "title": "Full-Motion Mounts",
+    "icon": "arm",
+    "short": "Swing-out arms so you can angle the TV toward the couch or the kitchen.",
+    "page": "tv-mounting.html#full-motion",
+    "price_label": "Mount +${{full}}"
+  },
+  {
+    "id": "soundbar",
+    "title": "Soundbar Mounting",
+    "icon": "soundbar",
+    "short": "Soundbar mounted level and centered under or above your TV.",
+    "page": "soundbar-mounting.html",
+    "price_label": "+${{soundbar}} with a TV install"
+  },
+  {
+    "id": "removal",
+    "title": "TV Removal",
+    "icon": "remove",
+    "short": "Take down an old TV or mount, during a new install or on its own.",
+    "page": "pricing.html#other-services",
+    "price_label": "From ${{r65}}"
+  },
+  {
+    "id": "cords",
+    "title": "Cord Covers",
+    "icon": "cord",
+    "short": "On-wall, paintable cord covers so the cables run neatly to the outlet.",
+    "page": "tv-mounting.html#cord-covers",
+    "price_label": "+${{cord}}"
+  }
+]

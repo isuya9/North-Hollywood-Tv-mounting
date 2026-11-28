@@ -1,0 +1,20 @@
+{
+  "name": "North Hollywood TV Mounting",
+  "short_name": "NH TV Mounting",
+  "domain": "https://REPLACE-WITH-DOMAIN.com",
+  "phone_display": "(747) 323-4860",
+  "phone_e164": "+17473234860",
+  "email": "REPLACE-WITH-EMAIL@example.com",
+  "google_maps_url": "https://maps.app.goo.gl/bCQsonyDDmGkSUCu7",
+  "google_review_url": "https://maps.app.goo.gl/bCQsonyDDmGkSUCu7",
+  "calendly_url": "https://calendly.com/suyacryptoking/30min",
+  "google_analytics_id": "",
+  "city": "North Hollywood",
+  "region": "CA",
+  "sms_greeting": "Hi! I'd like a quote to mount a TV.",
+  "same_day": true,
+  "tagline": "Professional TV mounting in North Hollywood and nearby Los Angeles neighborhoods.",
+  "description": "North Hollywood TV Mounting is a local, owner-operated TV installation service. We mount TVs, soundbars and full-motion arms level and secure, at flat prices you can see before you book.",
+  "legal_updated": "2026-11-28",
+  "google_site_verification": ""
+}

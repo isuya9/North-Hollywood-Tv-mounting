@@ -1,0 +1,136 @@
+{
+  "_help": "All prices in US dollars. Change a number, save, and the site rebuilds with the new price everywhere (calculator, pricing page, FAQs, structured data).",
+  "tv_sizes": [
+    {
+      "id": "s42",
+      "label": "42\" and under",
+      "price": 75
+    },
+    {
+      "id": "s64",
+      "label": "43\"–64\"",
+      "price": 99
+    },
+    {
+      "id": "s75",
+      "label": "65\"–75\"",
+      "price": 120
+    },
+    {
+      "id": "s85",
+      "label": "76\"–85\"",
+      "price": 150
+    },
+    {
+      "id": "s100",
+      "label": "86\"–100\"",
+      "price": 175
+    },
+    {
+      "id": "s100plus",
+      "label": "Over 100\"",
+      "price": 250
+    }
+  ],
+  "walls": [
+    {
+      "id": "drywall",
+      "label": "Drywall",
+      "price": 0
+    },
+    {
+      "id": "plaster",
+      "label": "Plaster",
+      "price": 0
+    },
+    {
+      "id": "masonry",
+      "label": "Brick, concrete or stone",
+      "price": 30
+    }
+  ],
+  "brackets": [
+    {
+      "id": "fixed",
+      "label": "Fixed or tilt mount",
+      "price": 40
+    },
+    {
+      "id": "full",
+      "label": "Full-motion mount",
+      "price": 50
+    }
+  ],
+  "addons": [
+    {
+      "id": "cord",
+      "label": "On-wall cord cover",
+      "note": "Paintable cover hides the cables",
+      "price": 30
+    },
+    {
+      "id": "soundbar",
+      "label": "Soundbar mounting",
+      "note": "Mounted level under or above the TV",
+      "price": 40
+    },
+    {
+      "id": "sbmount",
+      "label": "We supply the soundbar mount",
+      "note": "Only with soundbar mounting",
+      "price": 30,
+      "requires": "soundbar"
+    },
+    {
+      "id": "ceiling",
+      "label": "Ceiling mount",
+      "note": "TV hung from the ceiling",
+      "price": 50
+    }
+  ],
+  "removal": [
+    {
+      "id": "none",
+      "label": "No old TV to remove",
+      "price": 0
+    },
+    {
+      "id": "r65",
+      "label": "Remove old TV, up to 65\"",
+      "price": 40
+    },
+    {
+      "id": "r85",
+      "label": "Remove old TV, 66\"–85\"",
+      "price": 60
+    },
+    {
+      "id": "r86",
+      "label": "Remove old TV, 86\" and up",
+      "price": 100
+    }
+  ],
+  "other_services": [
+    {
+      "id": "rm_tv75",
+      "label": "TV removal only, up to 75\"",
+      "price": 70
+    },
+    {
+      "id": "rm_tv76",
+      "label": "TV removal only, 76\" and up",
+      "price": 100
+    },
+    {
+      "id": "rm_mount",
+      "label": "Mount removal only",
+      "price": 100
+    },
+    {
+      "id": "tvshelf",
+      "label": "Floating TV shelf (with a mounting job)",
+      "price": 70
+    }
+  ],
+  "note": "Prices cover labor plus any mount we supply. If the job on site is different from what was booked, we confirm the new price with you before starting."
+}
