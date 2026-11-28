@@ -3,4 +3,4 @@ Allow: /
 Disallow: /data/
 Disallow: /tools/
 
-Sitemap: https://REPLACE-WITH-DOMAIN.com/sitemap.xml
+Sitemap: https://northhollywoodtvmounting.com/sitemap.xml
