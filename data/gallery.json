@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "image": "photos/tv-above-carved-stone-mantel.jpg",
+    "title": "TV above a carved stone mantel",
+    "caption": "Centered between the built-ins, cables kept out of sight",
+    "alt": "Large TV mounted above a carved stone fireplace mantel between dark wood bookcases",
+    "hero": true
+  },
+  {
+    "image": "photos/tv-above-marble-fireplace.jpg",
+    "title": "TV above a marble fireplace",
+    "caption": "Leveled and centered over the mantel",
+    "alt": "Flat-screen TV mounted above a white marble fireplace"
+  },
+  {
+    "image": "photos/full-motion-mount-hang-test.jpg",
+    "title": "Every mount gets a hang test",
+    "caption": "Anchored into the studs, then tested with full body weight before the TV goes up",
+    "alt": "Installer hanging from a full-motion TV wall mount to test its strength"
+  },
+  {
+    "image": "photos/large-tv-soundbar-blue-wall.jpg",
+    "title": "Large TV with a soundbar",
+    "caption": "Soundbar mounted just under the TV",
+    "alt": "Large TV with a soundbar mounted below it on a blue accent wall"
+  },
+  {
+    "image": "photos/full-motion-tv-swung-out.jpg",
+    "before": "photos/full-motion-mount-before-tv.jpg",
+    "title": "Full-motion mount",
+    "caption": "Swings out and angles toward the room",
+    "alt": "TV on a full-motion wall mount extended out from the wall"
+  },
+  {
+    "image": "photos/tv-above-electric-fireplace.jpg",
+    "title": "TV above an electric fireplace",
+    "caption": "Mounted with clearance above a wall-hung electric fireplace",
+    "alt": "TV mounted above a wall-mounted electric fireplace"
+  },
+  {
+    "image": "photos/tv-above-marble-fireplace-2.jpg",
+    "title": "Marble fireplace, second view",
+    "caption": "Sits level with the mantel and windows",
+    "alt": "TV mounted above a marble fireplace between two windows"
+  },
+  {
+    "image": "photos/full-motion-mount-corner-wall.jpg",
+    "title": "Full-motion mount, ready for the TV",
+    "caption": "Bracket set on studs at the right viewing height",
+    "alt": "Full-motion TV wall mount installed on a white wall"
+  },
+  {
+    "image": "photos/full-motion-mount-hang-test-2.jpg",
+    "title": "Hang test, take two",
+    "caption": "If it holds me, it holds your TV",
+    "alt": "Installer smiling while hanging from an articulating TV mount"
+  }
+]

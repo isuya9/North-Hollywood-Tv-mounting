@@ -4,7 +4,7 @@
 import { test, before, after } from "node:test";
 import assert from "node:assert/strict";
 import { spawn, execFileSync } from "node:child_process";
-import { mkdtempSync, cpSync, writeFileSync, rmSync } from "node:fs";
+import { mkdtempSync, cpSync, writeFileSync, rmSync, mkdirSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join, dirname } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -57,6 +57,8 @@ before(async () => {
   // Second copy of the site with a sample photo + review, to test gallery and reviews.
   fixtureDir = mkdtempSync(join(tmpdir(), "nhsite-"));
   cpSync(ROOT, fixtureDir, { recursive: true, filter: s => !s.includes("/.git") && !s.includes("node_modules") });
+  // only the sample photos below, not the real ones
+  for (const d of ["photos", "assets/gallery"]) { rmSync(join(fixtureDir, d), { recursive: true, force: true }); mkdirSync(join(fixtureDir, d)); }
   execFileSync("python3", ["-c", `
 from PIL import Image, ImageDraw
 for n,c in (("living-room",(40,40,48)),("living-room-before",(200,190,170))):
